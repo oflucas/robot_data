@@ -39,16 +39,16 @@ actions_param:
 robot_param:
   - # 机器人1: front robot (robot15), left outer side.
     is_left_side: True
-    align_rt: [-333.94503654678806, 868.4950512148957, -194.57761035674213, -0.8552087278392972, -0.02362365647414988, 0.11131352219862145]
+    align_rt: [-333.94503654678806, 876, -246.8, -0.8552087278392972, -0.02362365647414988, 0.11131352219862145]
     real_period_list: [2.78, 2.78, 2.78] # One per action layer.
     # The pin should be calibrated at 25mm, but it is cali.ed at 20mm, then here we need to compensate [3, 3]
-    actions_offset: [3, 3] # [out, height] added to every action layer of this robot.
+    actions_offset: [0, 0] # [out, height] added to every action layer of this robot.
   - # 机器人2: back robot (robot16), left inner side.
     is_left_side: False
-    align_rt: [393.2, 708.41, -264, -0.760091, -0.009774, 3.133564]
+    align_rt: [393.2, 735, -336, -0.760091, -0.009774, 3.133564]
     real_period_list: [2.78, 2.78, 2.78] # One per action layer.
     # The pin should be calibrated at 25mm, but it is cali.ed at 20mm, then here we need to compensate [3, 3]
-    actions_offset: [3, 3] # [out, height] added to every action layer of this robot.
+    actions_offset: [0, 0] # [out, height] added to every action layer of this robot.
 executor_type: double-line-cart
 
 # Toggle side sequence (HMI "切换侧"): moves the two welding robots one move at a time, in order.
